@@ -1,7 +1,7 @@
 # FZ Survival Datapack 3.3 for Minecraft 26.1.2
 
 这是 FZ Survival Datapack 3.3 面向 Minecraft 26.1.2 的适配构建。
-本项目以 Harvey_Husky 发布的 FZ Survival Datapack 为原作基础，并参考工作目录中的 26.2 移植构建完成版本兼容调整。
+本项目以 Harvey_Husky 发布的 FZ Survival Datapack 为原作基础，并参考社区版本的 26.2 移植构建完成版本兼容调整。
 
 ## 功能
 
